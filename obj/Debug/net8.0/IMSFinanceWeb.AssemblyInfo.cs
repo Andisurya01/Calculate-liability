@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IMSFinanceWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b763aef79cae161f02e24a068204ba4cbb4b67f9")]
 [assembly: System.Reflection.AssemblyProductAttribute("IMSFinanceWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IMSFinanceWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

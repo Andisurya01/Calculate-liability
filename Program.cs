@@ -1,5 +1,5 @@
-using IMSFinanceWeb.Services;
 using IMSFinanceWeb.Data;
+using IMSFinanceWeb.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -20,8 +20,13 @@ if (!app.Environment.IsDevelopment())
 app.UseStaticFiles();
 app.UseRouting();
 
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Kontrak}/{action=Index}/{id?}");
+app.MapControllerRoute(name: "default", pattern: "{controller=Kontrak}/{action=Index}/{id?}");
 
 app.Run();
+
+// Ambil connection string dari environment variable Render
+var connStr =
+    Environment.GetEnvironmentVariable("DATABASE_URL")
+    ?? builder.Configuration.GetConnectionString("DefaultConnection");
+
+builder.Configuration["ConnectionStrings:DefaultConnection"] = connStr;
