@@ -1,0 +1,79 @@
+{
+  "kontrak": [
+    {
+      "kontrak_no": "AGR00001",
+      "client_name": "SUGUS",
+      "otr": 240000000.00,
+      "jadwal_angsuran": [
+        { "angsuran_ke": 1,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-01-25" },
+        { "angsuran_ke": 2,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-02-25" },
+        { "angsuran_ke": 3,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-03-25" },
+        { "angsuran_ke": 4,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-04-25" },
+        { "angsuran_ke": 5,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-05-25" },
+        { "angsuran_ke": 6,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-06-25" },
+        { "angsuran_ke": 7,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-07-25" },
+        { "angsuran_ke": 8,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-08-25" },
+        { "angsuran_ke": 9,  "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-09-25" },
+        { "angsuran_ke": 10, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-10-25" },
+        { "angsuran_ke": 11, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-11-25" },
+        { "angsuran_ke": 12, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2024-12-25" },
+        { "angsuran_ke": 13, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-01-25" },
+        { "angsuran_ke": 14, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-02-25" },
+        { "angsuran_ke": 15, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-03-25" },
+        { "angsuran_ke": 16, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-04-25" },
+        { "angsuran_ke": 17, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-05-25" },
+        { "angsuran_ke": 18, "angsuran_per_bulan": 12906667.00, "tanggal_jatuh_tempo": "2025-06-25" }
+      ]
+    },
+    {
+      "kontrak_no": "AGR00002",
+      "client_name": "BUDI",
+      "otr": 180000000.00,
+      "jadwal_angsuran": [
+        { "angsuran_ke": 1,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-01-25" },
+        { "angsuran_ke": 2,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-02-25" },
+        { "angsuran_ke": 3,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-03-25" },
+        { "angsuran_ke": 4,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-04-25" },
+        { "angsuran_ke": 5,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-05-25" },
+        { "angsuran_ke": 6,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-06-25" },
+        { "angsuran_ke": 7,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-07-25" },
+        { "angsuran_ke": 8,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-08-25" },
+        { "angsuran_ke": 9,  "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-09-25" },
+        { "angsuran_ke": 10, "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-10-25" },
+        { "angsuran_ke": 11, "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-11-25" },
+        { "angsuran_ke": 12, "angsuran_per_bulan": 16800000.00, "tanggal_jatuh_tempo": "2024-12-25" }
+      ]
+    },
+    {
+      "kontrak_no": "AGR00003",
+      "client_name": "SARI",
+      "otr": 320000000.00,
+      "jadwal_angsuran": [
+        { "angsuran_ke": 1,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-03-25" },
+        { "angsuran_ke": 2,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-04-25" },
+        { "angsuran_ke": 3,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-05-25" },
+        { "angsuran_ke": 4,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-06-25" },
+        { "angsuran_ke": 5,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-07-25" },
+        { "angsuran_ke": 6,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-08-25" },
+        { "angsuran_ke": 7,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-09-25" },
+        { "angsuran_ke": 8,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-10-25" },
+        { "angsuran_ke": 9,  "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-11-25" },
+        { "angsuran_ke": 10, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2024-12-25" },
+        { "angsuran_ke": 11, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-01-25" },
+        { "angsuran_ke": 12, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-02-25" },
+        { "angsuran_ke": 13, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-03-25" },
+        { "angsuran_ke": 14, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-04-25" },
+        { "angsuran_ke": 15, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-05-25" },
+        { "angsuran_ke": 16, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-06-25" },
+        { "angsuran_ke": 17, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-07-25" },
+        { "angsuran_ke": 18, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-08-25" },
+        { "angsuran_ke": 19, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-09-25" },
+        { "angsuran_ke": 20, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-10-25" },
+        { "angsuran_ke": 21, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-11-25" },
+        { "angsuran_ke": 22, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2025-12-25" },
+        { "angsuran_ke": 23, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2026-01-25" },
+        { "angsuran_ke": 24, "angsuran_per_bulan": 18346667.00, "tanggal_jatuh_tempo": "2026-02-25" }
+      ]
+    }
+  ]
+}
